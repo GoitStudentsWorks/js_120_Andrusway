@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/project-CodeCrafters-3-js/",
+    "build": "vite build --base=/js_120_Andrusway/",
     "preview": "vite preview"
   },
   "devDependencies": {
